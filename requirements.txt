@@ -1,10 +1,7 @@
-torch>=2.0.0
-torchvision>=0.15.0
-numpy>=1.23.0
-Pillow>=9.0.0
-PyYAML>=6.0
-tensorboard>=2.12.0
-wandb>=0.15.0
-scikit-learn>=1.2.0
-matplotlib>=3.7.0
-pandas>=2.0.0
+# VL-KAN runtime dependencies (Python >= 3.10).
+# Pinned to compatible lower bounds for reproducible execution.
+
+torch>=2.1,<3.0          # core framework (torch.amp, autograd, grid_sample, lstsq)
+pillow>=10.0             # CAPTCHA rendering and image I/O
+numpy>=1.24              # incidental numeric interop (optional but recommended)
+tensorboard>=2.15        # training telemetry (trainer degrades gracefully if absent)
